@@ -1,4 +1,15 @@
 package com.cfs.paymentsystem.dto;
 
-public class CreateOrderResponse {
+public record CreateOrderResponse(
+
+        String keyId,
+        String orderId,
+        int amountInPaise,
+        String currency,
+        String courseId,
+        String courseTitle,
+        String studentName,
+        String email
+) {
+
 }
