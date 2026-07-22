@@ -9,7 +9,7 @@ A **Java Spring Boot multi-module backend system** that lets students purchase o
 [![Maven](https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white)](https://maven.apache.org/)
 [![REST API](https://img.shields.io/badge/API-REST-blue)](#-api-documentation)
 [![License](https://img.shields.io/badge/License-Not%20Specified-lightgrey)](#-license)
-[![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-yellow)](#-honest-project-status)
+
 
 ---
 
