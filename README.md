@@ -8,7 +8,8 @@ A **Java Spring Boot multi-module backend system** that lets students purchase o
 [![Razorpay](https://img.shields.io/badge/Razorpay-Payment%20Gateway-02042B?logo=razorpay&logoColor=white)](https://razorpay.com/)
 [![Maven](https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white)](https://maven.apache.org/)
 [![REST API](https://img.shields.io/badge/API-REST-blue)](#-api-documentation)
-[![License](https://img.shields.io/badge/License-Not%20Specified-lightgrey)](#-license)
+![License](https://img.shields.io/badge/License-Educational-blue)
+![Status](https://img.shields.io/badge/Status-Active%20Development-yellow)
 
 
 ---
